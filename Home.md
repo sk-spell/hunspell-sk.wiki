@@ -80,6 +80,7 @@ Kategória časti reči (Part of speech)
 Skloňovacia prípona. Všetky skloňovacie prípony sú odstránené hľadaním koreňa slova. Morfologické generovanie závisí na poradí prípon. 
 ```
 feet st:foot is:plural
+absurdít po:noun st:absurdita is:instrumental is:genitive
 ```
 
 ### ts
