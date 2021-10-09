@@ -56,13 +56,16 @@ pre ich preklepy.
 (dokončiť)
 
 ### po
-Kategória časťi reči (Part of speech)
+Kategória časti reči (Part of speech)
 
 ### ds
 (dokončiť)
 
 ### is
-(dokončiť)
+Skloňovacia prípona. Všetky skloňovacie prípony sú odstránené hľadaním koreňa slova. Morfologické generovanie závisí na poradí prípon. 
+```
+feet st:foot is:plural
+```
 
 ### ts
 (dokončiť)
