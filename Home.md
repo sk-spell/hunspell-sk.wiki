@@ -50,7 +50,22 @@ pre ich preklepy.
 (dokončiť)
 
 ### st
-(dokončiť)
+Koreň slova. Voliteľné: predvolený koreň slova je slovníková položka v morfológickej analýza.
+Pole koreň slova je užitočné pre virtuálne korene slov (slovníkové slová s príznakom/flago NEEDAFFIX) a morfologické výnimky namiesto nových, jednorazovo používaných morfologických pravidiel. 
+
+```
+feet  st:foot  is:plural
+mice  st:mouse is:plural
+teeth st:tooth is:plural
+```
+
+Slovné formy s viacerými koreňmi slova vyžadujú viacnásobné zápisy do slovníka:
+```
+lay po:verb st:lie is:past_2
+lay po:verb is:present
+lay po:noun
+```
+
 
 ### al
 (dokončiť)
