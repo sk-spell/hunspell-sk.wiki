@@ -1,5 +1,6 @@
 [Popis štruktúry (anglicky)]( https://www.manpagez.com/man/5/hunspell/)
 
+_Čiastočný preklad_:
 
 ## Morfologická analýza
 
@@ -36,3 +37,47 @@ stem(drink) = po:verb
 analyze(drinkable) = po:verb ds:able
 stem(drinkable) = drinkable
 ```
+
+## Voliteľné dátové polia 
+
+Štandardné morfologické a iné ID (používané pre návrhy,  hľadanie koreňa slova a morfologické generovanie):
+
+### ph
+Alternatívny prepis pre lepšie návrhy, napríklad pre preklepy súvisiace so špeciálnym pravopisom a výslovnosťou
+slova. Je to najlepší spôsob, ako zvládnuť bežné preklepy stojí za to pridať pole `ph:` do najviac postihnutých niekoľko tisíc slovníkových slov (alebo dvojíc slov atď.), aby ste získali správne návrhy
+pre ich preklepy.
+
+(dokončiť)
+
+### st
+(dokončiť)
+
+### al
+(dokončiť)
+
+### po
+Kategória časťi reči (Part of speech)
+
+### ds
+(dokončiť)
+
+### is
+(dokončiť)
+
+### ts
+(dokončiť)
+
+### sp
+(dokončiť)
+
+### pa
+(dokončiť)
+
+### dp
+Plánované: derivačná predpona 
+
+### ip
+Plánované: ohýbacia predpona 
+
+### ip
+Plánované: terminálna predpona 
