@@ -1,0 +1,1 @@
+[17 (ever so slightly) weird facts about the most popular dictionary format](https://towardsdatascience.com/17-ever-so-slightly-weird-facts-about-the-most-popular-dictionary-format-9c7beac8a998)
